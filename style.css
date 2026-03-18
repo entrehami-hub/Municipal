@@ -1,0 +1,10 @@
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 300px;
+    border-radius: 10px;
+}
